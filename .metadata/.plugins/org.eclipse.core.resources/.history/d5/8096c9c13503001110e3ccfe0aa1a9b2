@@ -1,0 +1,54 @@
+package practicing1;
+
+import java.util.Arrays;
+
+public class Solution {
+	public static void main(String[] args) {
+		// 선택 정렬
+		int[] arr = { 56, 78, 67, 42, 25, 210 };
+		int N = arr.length;
+
+		System.out.println(searchForNoSort(arr, N, 788));
+	}
+
+	// arr: 찾고자 하는 배열, N: 배열 길이, key : 찾고 싶은 값
+	// while문으로 정렬되어있지 않은 배열 순차검색
+	public static int searchWhileNoSort(int[] arr, int N, int key) {
+		int i = 0;
+		while (i < N) {
+			if (arr[i] == key) {
+				return i;
+			}
+			i++;
+		}
+		return -1;
+	}
+
+	// for문으로 메서드 구현
+	public static int searchForNoSort(int []arr, int N, int key) {
+		for(int i=0; i<N; i++) {
+			if(arr[i]==key) return i;
+		}
+		return -1;
+	}
+
+	// arr, N, key
+	// 정렬되어있는 배열 순차검색 for문, while문으로 구현
+	public static int searchWhileSort(int []arr, int N, int key) {
+		int i=0;
+		while(i<N) {
+			if(arr[i]==key) return i;
+			if(arr[i]>key) return -1;
+		}
+		return -1;	
+	}
+	public static int searchForSort(int[]arr, int N, int key) {
+		for(int i=0; i<N; i++) {
+			if(arr[i]==key) return i;
+			if(arr[i]>key) return -1;
+		}
+		return -1;
+	}
+	
+
+}

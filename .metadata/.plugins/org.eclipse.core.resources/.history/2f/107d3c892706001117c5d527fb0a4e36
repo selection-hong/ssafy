@@ -1,0 +1,43 @@
+import java.util.Scanner;
+
+public class practicing {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+
+		int T = sc.nextInt();
+
+		for (int tc = 1; tc <= T; tc++) {
+			String s = sc.next();
+			int N = sc.nextInt();
+			int M = s.length();
+			
+			int count=0;
+			String[] st = new String[50];
+			for (int i = 0; i < M - N + 1; i++) {
+				for (int j = 0; j < N; j++) {
+					//
+					if (s.charAt(j) != s.charAt(j + i)) {
+						break;
+					} else {
+						count++;
+					}
+					if(count==2) {
+						for (int k = 0; k < N; k++) {
+							st[k] += s.charAt(j);
+						}
+					}
+				}
+
+			}
+			
+			System.out.print("#" + tc + " ");
+			for (int i = 0; i < st.length; i++) {
+				if (st[i] != null) {
+					System.out.println(st[i]);
+				}
+
+			}
+
+		}
+	}
+}

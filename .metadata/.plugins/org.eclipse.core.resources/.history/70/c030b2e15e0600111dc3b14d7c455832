@@ -1,0 +1,33 @@
+import java.util.Scanner;
+
+public class practicing {
+	//데이터 : 문자열
+	//Node 객체 클래스 생성  -> 데이터 필드1, 링크필드1, 기본 생성자, data파라미터 생성자
+	class Node{
+		String data;
+		Node link;
+
+		
+		
+	}
+	
+	Node head;
+	
+	/*
+	 * List 클래스
+	 *1. 삽입
+	 * addFirst(String data) : void
+	 * addLast(String data) : void
+	 * add(int idx, String data) : void
+	 * 2. 조회
+	 * get(int idx) : Node
+	 * 3. 삭제
+	 * removeFirst() : String
+	 * remove(int idx) : String
+	 * 4. 출력
+	 * printList(): void
+	 */
+	
+}
+
+

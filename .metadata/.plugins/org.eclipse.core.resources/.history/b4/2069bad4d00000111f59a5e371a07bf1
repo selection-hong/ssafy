@@ -1,0 +1,20 @@
+package exception_user;
+
+public class UserExceptionTest {
+    public static String[] fruits = {"두리안", "딸기", "복숭아", "수박"}; //
+
+    public static void main(String[] args) {
+        // sell("개살구");
+        // sell("딸기");
+    }
+
+    public static void sell(String name) {
+        for(int i = 0; i < fruits.length; i++) {
+            if(fruits[i].equals(name)) {
+                System.out.println("판매완료"); //
+                fruits[i] = null; // 판매된 항목 삭제 처리
+                return;
+            }
+        }
+    }
+}

@@ -1,0 +1,24 @@
+package practicing1;
+
+import java.util.Arrays;
+
+public class Solution {
+	public static void main(String[] args) {
+		//배열 선언하기 위해 자료형, 이름, 길이
+		
+		int[] nums=new int[10];
+		
+		int[] nums1=new int [] {1,2,3,4,5};
+		int[] nums2= {6,7,8,9,10};
+		
+		int len=nums.length;
+		
+		nums[0]=100;
+		int idx=5;
+		nums[idx]=1000;
+		
+		System.out.println(Arrays.toString(nums));
+	}
+	
+	
+}

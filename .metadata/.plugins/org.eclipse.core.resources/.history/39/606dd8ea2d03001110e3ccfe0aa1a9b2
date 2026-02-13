@@ -1,0 +1,54 @@
+package practicing1;
+
+import java.util.Arrays;
+
+public class Solution {
+	public static void main(String[] args) {
+//		// 선택 정렬
+//		// 배열 {5,6,7,4,2,10} 대입
+//		int[] arr = { 5, 6, 7, 4, 2, 10 };
+//		// 길이 저장 변수 선언
+//		int N = arr.length;
+//		// 반복문
+//		//- 가장 작은 값 현재 인덱스 초기화, for문 순회하며 mine if문으로 구현
+//		// 작은 값과 현재 큰순회 인덱스 swap
+//		for(int i=0;i<N-1;i++) {
+//			int minIdx= i;
+//			for(int j=i+1;j<N;j++) {
+//				if(arr[minIdx]>arr[j]);
+//					minIdx=j;
+//			}
+//			int tmp=arr[i];
+//			arr[i]=arr[minIdx];
+//			arr[minIdx]=tmp;
+//		}
+//		
+//		System.out.println(Arrays.toString(arr));
+		int[] arr = { 56, 78, 67, 42, 25, 210 };
+
+		int N = arr.length; // 길이를 저장할꺼야
+
+		// for문 2개면 충분
+
+		for (int i = 0; i < N - 1; i++) {
+			int minIdx = i; // 현재 정렬하고 싶은 자리가 가장 작은 값이라고 가정(초기화)
+			for (int j = i + 1; j < N; j++) {
+				// minIdx가 가장 작은 값을 가리키고 있다라고 믿고 있음
+				// j가 들여다 본 값이 더작네? 갱신
+				if (arr[minIdx] > arr[j]) {
+					minIdx = j; // 여러번 일어날 수 있음(사이클 당)
+				}
+			}
+//			if(minIdx == i) continue;
+			// 가장 작은 값을 가리키는 인덱스를 알고 있게됨.
+			int tmp = arr[i];
+			arr[i] = arr[minIdx];
+			arr[minIdx] = tmp;
+
+		} // i번 자리를 정렬시키겠다 / N-1번 사이클 돌겠다
+
+		System.out.println(Arrays.toString(arr));
+
+	}
+
+}

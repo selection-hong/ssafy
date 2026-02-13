@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;Java_09_파일입출력&apos; to &apos;Java_10_파일입출력&apos;" description="Rename resource &apos;Java_09_파일입출력&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/Java_09_파일입출력" name="Java_10_파일입출력" stamp="1769645352613" updateReferences="true"/>
+</session>

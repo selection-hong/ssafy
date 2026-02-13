@@ -1,0 +1,30 @@
+package practicing1;
+
+import java.util.Arrays;
+
+public class Solution {
+	public static void main(String[] args) {
+		// 선택 정렬
+		// 배열 {5,6,7,4,2,10} 대입
+		int[] arr = { 5, 6, 7, 4, 2, 10 };
+		// 길이 저장 변수 선언
+		int N = arr.length;
+		// 반복문
+		//- 가장 작은 값 현재 인덱스 초기화, for문 순회하며 mine if문으로 구현
+		// 작은 값과 현재 큰순회 인덱스 swap
+		for(int i=0;i<N-1;i++) {
+			int maxIdx= i;
+			for(int j=i+1;j<N;j++) {
+				if(arr[maxIdx]<arr[j]){
+					maxIdx=j;
+				}
+			}
+			int tmp=arr[i];
+			arr[i]=arr[maxIdx];
+			arr[maxIdx]=tmp;
+		}
+		
+		System.out.println(Arrays.toString(arr));
+	}
+
+}

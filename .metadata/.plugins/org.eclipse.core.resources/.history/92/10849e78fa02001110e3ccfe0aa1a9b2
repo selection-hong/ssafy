@@ -1,0 +1,11 @@
+public class Stack07_재귀함수 {
+	static int cnt=0;
+	public static void main(String[] args) {
+		function1();
+	}
+	public static void function1() {
+		System.out.println("함수 1 호출");
+		System.out.println(cnt++);
+		function1();
+	}
+}

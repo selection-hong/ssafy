@@ -1,0 +1,36 @@
+import java.util.Scanner;
+
+public class 문제풀이02_swea_1228_암호문1 {
+	/*
+	 * 
+	 */
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+//		Scanner sc=new Scanner(input);
+		
+//		int T=sc.nextInt();
+		int T=10;
+		for(int tc=1; tc<=T; tc++) {
+		//int 자료형만으로는 처리 불가한 숫자인(21억넘어가는)경우 -> long
+		/*
+		 * 0~999999사이 수를 나열해 만든 암호문
+		 * 명령어 : I 위치 숫자개수 숫자열
+		 * 
+		 * 
+		 * 
+		 * 원본 암호문 길이 10이상 20이하 정수
+		 * 원본 암호문 
+		 * 명령어 개수 5이상 10이하 정수
+		 * 출력 공백 문자 후 수정된 암호문의 처음 10개항 출력해야 한다인데 
+		 * 
+		 * 
+		 * 
+		 */
+		
+			
+			System.out.println("#"+tc+" ");
+		}
+	}
+//	static String input= "input 내용 붙여넣기" +"" -> 끝에 빈문자 추가 권장
+
+}

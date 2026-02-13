@@ -1,0 +1,62 @@
+import java.util.Scanner;
+
+public class practicing {
+	
+	//전역으로 큐 배열 선언 , size초기화는 문제 보고 결정
+	public static int[] q=new int[10];
+	
+	//전역 삭제위치 front
+	public static int front =-1;
+	//전역 삽입 위치 rear
+	public static int rear =-1;
+			
+			//메인메서드에서 enqueue, 공백체크하고 deque
+	public static void main(String[] args) {
+		
+		enQ(10);
+		enQ(20);
+		enQ(30);
+		enQ(40);
+		
+		while(!isEmpty()) {
+			System.out.println(deQ());
+		}
+		
+		
+	}
+	
+	//공백 확인 메서드
+	public static boolean isEmpty() {
+		return rear==front;
+	}
+	
+	//포화 체크
+	public static boolean isFull() {
+		return rear==q.length-1;
+	}
+	
+	//삽입 item 넣기
+	public static void enQ(int item) {
+		if(!isFull()) {
+			q[++rear]=item;
+		}else{System.out.println("full");}
+	}
+	
+ 	//삭제
+	public static Integer deQ() {
+		//공백검사
+		if(isEmpty()) {
+			System.out.println("꺼낼 값이 없어요.");
+//			return -1;
+//			return Integer.MIN_VALUE;
+//			일단은 **-1**이나 **Integer.MIN_VALUE**를 쓰되, 주석을 잘 달아두는 것으로 충분함.
+			return null;
+		}
+		return q[++front]; //실제로 데이터를 지운건가? X
+	}
+
+	
+	//초기화용 메서드는 잘안씀.... 
+}
+
+
